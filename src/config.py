@@ -8,7 +8,7 @@ load_dotenv()
 PLACEHOLDER_KEY = "your_api_key_here"
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
 DEFAULT_EMBED_MODEL = "gemini-embedding-001"
-DEFAULT_SIMILARITY_THRESHOLD = 0.55
+DEFAULT_SIMILARITY_THRESHOLD = 0.72
 
 
 def get_gemini_api_key():
