@@ -1,0 +1,93 @@
+[
+  {
+    "ticket_id": "TKT_201",
+    "subject": "Return opened 4K monitor without original box",
+    "body": "Hi, I opened the 4K monitor from order ORD_7001 and recycled the retail box and foam inserts. Since it arrived within the last month, can I still return it and will any fee apply?",
+    "customer_email": "maya.kapoor@example.com",
+    "order_id": "ORD_7001"
+  },
+  {
+    "ticket_id": "TKT_202",
+    "subject": "Immediate refund while keyboard is in transit",
+    "body": "I changed my mind on order ORD_7002. Can you cancel and issue an immediate refund today while the package is still in transit?",
+    "customer_email": "maya.kapoor@example.com",
+    "order_id": "ORD_7002"
+  },
+  {
+    "ticket_id": "TKT_203",
+    "subject": "Return request for office chair after two months",
+    "body": "I would like a refund for the ergonomic chair under order ORD_7003 delivered back in early October. Am I still eligible under your return policy?",
+    "customer_email": "liam.chen@example.com",
+    "order_id": "ORD_7003"
+  },
+  {
+    "ticket_id": "TKT_204",
+    "subject": "Clearance headphones arrived cracked out of the box",
+    "body": "My clearance headphones in order ORD_7005 arrived last week with a cracked headband straight from the factory. Since they were final sale, can I still get a replacement or refund?",
+    "customer_email": "sara.bennett@example.com",
+    "order_id": "ORD_7005"
+  },
+  {
+    "ticket_id": "TKT_205",
+    "subject": "Overdue USB C hub package missing since November",
+    "body": "Order ORD_7004 had an estimated delivery date of November 21 and has not moved since. Can we file a lost package carrier claim today under your shipping rules?",
+    "customer_email": "liam.chen@example.com",
+    "order_id": "ORD_7004"
+  },
+  {
+    "ticket_id": "TKT_206",
+    "subject": "Change shipping street address for webcam order",
+    "body": "I placed order ORD_7006 yesterday and noticed a typo in my apartment number. Can your team update the shipping address before it leaves the warehouse?",
+    "customer_email": "dev.nair@example.com",
+    "order_id": "ORD_7006"
+  },
+  {
+    "ticket_id": "TKT_207",
+    "subject": "Reroute out for delivery lamp to my office",
+    "body": "Hello, I forgot my order number, but I bought a Smart Desk Lamp on this email. If it is already out for delivery today, can support reroute the package to my office?",
+    "customer_email": "anita.desai@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "TKT_208",
+    "subject": "Dead pixel cluster on 4K Gaming Monitor",
+    "body": "My 4K Gaming Monitor from order ORD_7008 developed five bright dead pixels on the center panel under normal office use. Does your hardware warranty cover a replacement?",
+    "customer_email": "omar.farooq@example.com",
+    "order_id": "ORD_7008"
+  },
+  {
+    "ticket_id": "TKT_209",
+    "subject": "Account data export and deletion request",
+    "body": "Under privacy guidelines, I want a copy of my account data and permanent deletion of my profile. How long does fulfillment take and do you retain anything?",
+    "customer_email": "sara.bennett@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "TKT_210",
+    "subject": "Duplicate card charge on order ORD_7007",
+    "body": "My card statement shows a duplicate charge on order ORD_7007 after a refund was already issued, and I am considering a bank chargeback. Please advise.",
+    "customer_email": "elena.rossi@example.com",
+    "order_id": "ORD_7007"
+  },
+  {
+    "ticket_id": "TKT_211",
+    "subject": "iOS app crashes right after Face ID login",
+    "body": "After updating to version 4.2 on iOS, the mobile app crashes immediately on the home screen right after biometric login.",
+    "customer_email": "anita.desai@example.com",
+    "order_id": null
+  },
+  {
+    "ticket_id": "TKT_212",
+    "subject": "Post purchase price match guarantee for monitor",
+    "body": "I noticed the 27 Inch 4K Monitor from order ORD_7001 dropped by 40 USD in a weekend promo. Do you offer a 14 day post purchase price match credit?",
+    "customer_email": "maya.kapoor@example.com",
+    "order_id": "ORD_7001"
+  },
+  {
+    "ticket_id": "TKT_213",
+    "subject": "Bitcoin payment and international customs duty reimbursement",
+    "body": "Does your store accept Bitcoin or USDC stablecoin checkout for future bulk orders, and do you reimburse international customs import duties?",
+    "customer_email": "liam.chen@example.com",
+    "order_id": null
+  }
+]
