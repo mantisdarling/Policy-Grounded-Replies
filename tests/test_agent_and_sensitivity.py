@@ -2,7 +2,6 @@
 
 import logging
 from types import SimpleNamespace
-import pytest
 from google.genai import errors as genai_errors
 from google.genai import types
 from src.agent import AgentReplyResult, parse_policy_response, run_policy_agent
